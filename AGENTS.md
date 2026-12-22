@@ -20,7 +20,7 @@ pengxiao-skills/
     ├── multi-agent-orchestration/  # 多智能体编排范式落地（Qoder / Codex 等）
     ├── reader-first/              # 回复与报告的组织、审阅，以及全局交付底线的显式安装；长文与程序性表达可选加严
     ├── eli5/                       # 极简 HTML 图解（大图、少字）
-    ├── docs-notes/                 # 项目知识规范接入与整理：固定 docs/spec/notes，lessons 按需；自包含 DOCS_NOTES.md，日常不回读源 skill；四份写作 ref 留源 skill 作专项指导、不复制到目标；显式整理默认不挪文件
+    ├── docs-notes/                 # 项目知识规范接入与整理：新项目推荐统一目录（doc-note/）、已有项目沿用平铺，固定 docs/spec/notes，lessons 按需；含分层路由、易变事实收口、冷热分区与顺带校准软规则，补齐漂移/臃肿症状触发但不接管日常写作（日常不回读源 skill）；四份写作 ref 留源 skill 不复制；显式整理默认不挪文件
     ├── reading-edition/            # 技术 Markdown 报告转单文件自包含 HTML 阅读版（迁自 odps 项目）
     ├── typed-review/               # 自定义审核 YAML + TypeSafe/JEV 并发检查 runner，只做一次性检查、不含持久 hook 或 CI
     └── personal-memory/            # 用户个人记忆库接入（读规范 / 接入 / 导出 / 整理上浮），数据根固定 ~/.personal-memory
